@@ -56,6 +56,13 @@
       "note": "嘴唇校准前的跟随版本与斜转眨眼预览",
       "tag": "models-08-tracking",
       "count": 5
+    },
+    {
+      "id": "studio/01-local",
+      "title": "绯月 Studio 本地版",
+      "note": "早期网页包和启动脚本，14 个第三方依赖由本地 Studio 提供",
+      "tag": "studio-01-local",
+      "count": 30
     }
   ],
   "files": [
@@ -793,6 +800,486 @@
       "sha256": "4165d04743f068957a07cde4f7974ea2a9fd55d4c167caefacb1cdf04f360d6f",
       "path": "models/08-tracking/鼠标跟随_斜转眨眼.png",
       "stage": "models/08-tracking"
+    },
+    {
+      "member": "绯月Studio/界面预览.png",
+      "sha256": "9e9ea5cb4942e26a969dd83bd4f7e23bbe0d593952b27f9ec6bb037ec663a1a9",
+      "bytes": 547522,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        11,
+        46
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/界面预览.png",
+      "path": "studio/01-local/绯月Studio/界面预览.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/使用说明.md",
+      "sha256": "3e31d4771220d074d69e86c21ce64148cbb1f1da74d45f40b8db06e237df331c",
+      "bytes": 2710,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        14,
+        14
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/使用说明.md",
+      "path": "studio/01-local/绯月Studio/使用说明.md",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/斜转半闭眼.png",
+      "sha256": "72a6e5fc958d58f43bef376cfb39f1aa4c6a8aef17be5caa96003e6352b5744e",
+      "bytes": 332056,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        11,
+        46
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/斜转半闭眼.png",
+      "path": "studio/01-local/绯月Studio/斜转半闭眼.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/斜转闭眼.png",
+      "sha256": "d9793afc0817245ae317a526fde523344bafd4716e97eb9c8b067416bfdab4cd",
+      "bytes": 330311,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        11,
+        48
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/斜转闭眼.png",
+      "path": "studio/01-local/绯月Studio/斜转闭眼.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/app.js",
+      "sha256": "cfe8a0712b7974df391cf13ace16044012c97a2a7e6ec533e43918e30d199709",
+      "bytes": 19334,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        12,
+        50
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/app.js",
+      "path": "studio/01-local/绯月Studio/public/app.js",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/index.html",
+      "sha256": "19117eb8df44cfaf466e5b085e3cc4fc681778185a3b0f0323eae7af16ecc5fa",
+      "bytes": 3015,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        3,
+        30
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/index.html",
+      "path": "studio/01-local/绯月Studio/public/index.html",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/studio.css",
+      "sha256": "785af5fa173d1abcd5c6e6b312ef0ffb19787d55f1229157cc1770d905bcd7e1",
+      "bytes": 7336,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        12,
+        50
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/studio.css",
+      "path": "studio/01-local/绯月Studio/public/studio.css",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.angry.exp3.json",
+      "sha256": "98bacc260d618079f916df94f201c22d8ccde920c029c01fc793ae4dd670e756",
+      "bytes": 669,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.angry.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.angry.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.cdi3.json",
+      "sha256": "67cfec3518a3f654be062c31cffd810680392b7348e7495d08c72ade77d4165d",
+      "bytes": 9773,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        0,
+        38
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.cdi3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.cdi3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.focused.exp3.json",
+      "sha256": "fae5aebb7a34e3285b195e76c81af8254e702e4012a1ac71f1f9c6ae6cf6f461",
+      "bytes": 689,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.focused.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.focused.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.moc3",
+      "sha256": "033fb9441728ee439be7544b916eb184ad1412f6c097f0a583fbd74a35999392",
+      "bytes": 1319040,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.moc3",
+      "path": "studio/01-local/绯月Studio/public/model/model.moc3",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.moc3.report.json",
+      "sha256": "cdb6777a4f3d09902e078f3999fd470f3bf5baebc335f0df4982b90da738c5f8",
+      "bytes": 15433,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.moc3.report.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.moc3.report.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.model3.json",
+      "sha256": "beed61c133495477abf6f3dee102f7b59b431381820015a86062878d88d092a5",
+      "bytes": 1216,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.model3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.model3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.motion.motion3.json",
+      "sha256": "7fe8803ac1aba3627a92d5ee5b54f8f35a072f7a57ac9e716ce43eacace8526b",
+      "bytes": 8374,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.motion.motion3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.motion.motion3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.motion2.motion3.json",
+      "sha256": "31be5022a2438d301ef6030dc93dbf705c97ed2f71ff58bf390f529436d98a90",
+      "bytes": 4762,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.motion2.motion3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.motion2.motion3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.motion3.motion3.json",
+      "sha256": "beab29d0dc30a628745ef58fa896c38ab0b331344ac044ea4ded4265d8f1bfc7",
+      "bytes": 7670,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.motion3.motion3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.motion3.motion3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.physics3.json",
+      "sha256": "2e92c39d4bc87bba45d7161f234e4f1952f4b3fa96cb8a8042d89fe67e5483b6",
+      "bytes": 37279,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        0,
+        38
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.physics3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.physics3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.sad.exp3.json",
+      "sha256": "e0f88d2ce01fa6f4718051ec6a15c803d70064011cf370cee15e50bf19978c82",
+      "bytes": 671,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.sad.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.sad.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.smile.exp3.json",
+      "sha256": "59e6869c12dad404623dc587086b79909262b1d027bdcf1a27a58aa8c2d50377",
+      "bytes": 668,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.smile.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.smile.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.soft_smile.exp3.json",
+      "sha256": "9d29a893256a2b322d3870728e10f0f843f9a7d69912db36465ee7507cea42e2",
+      "bytes": 686,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.soft_smile.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.soft_smile.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.surprised.exp3.json",
+      "sha256": "9b7850b565e3c2edef7534fb62fa364285063c254b76d079328dc8ee747b9097",
+      "bytes": 669,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.surprised.exp3.json",
+      "path": "studio/01-local/绯月Studio/public/model/model.surprised.exp3.json",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_00.png",
+      "sha256": "e37936d712dd3889567108b244dfcfbe7dec31d6e40d3758501e748c581300c3",
+      "bytes": 1233510,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_00.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_00.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_01.png",
+      "sha256": "216dbe2afead3d139dc18d69e8906c7286be351f5ee430d6912fb3ab5ff53ac0",
+      "bytes": 124864,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_01.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_01.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_02.png",
+      "sha256": "a9b18c9d922de99201f75a7844ff52ab66a333595bffb2965bfa2cd05cb2689d",
+      "bytes": 1639881,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_02.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_02.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_03.png",
+      "sha256": "3ba3cb975f1996b1396e7b8c224b261f668df1cd19dc9084ec63cc10bb17a754",
+      "bytes": 301451,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_03.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_03.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_04.png",
+      "sha256": "e3ba5885ef8043fae6292331444f528068afc4613d98147d2bb3deb9724b75bc",
+      "bytes": 609265,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_04.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_04.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_05.png",
+      "sha256": "03fac0572807cb86bb2a3d9f596363a560858f22120a364687a58887d49f0bfe",
+      "bytes": 2765716,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_05.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_05.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "绯月Studio/public/model/model.4096/texture_06.png",
+      "sha256": "273c5f66285d0a9d438cbfa6e54e0b19f583f3377e3dd87d62a4b2724ffbc497",
+      "bytes": 717629,
+      "time": [
+        2026,
+        12,
+        16,
+        20,
+        54,
+        16
+      ],
+      "source": "绯月Studio_本地版.zip!/绯月Studio/public/model/model.4096/texture_06.png",
+      "path": "studio/01-local/绯月Studio/public/model/model.4096/texture_06.png",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "启动绯月Studio.cmd",
+      "sha256": "ded7534c0126db89d6a211a57190fe6431b0690a208663fce4929a304ce9c5c2",
+      "bytes": 71,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        11,
+        40
+      ],
+      "source": "绯月Studio_本地版.zip!/启动绯月Studio.cmd",
+      "path": "studio/01-local/启动绯月Studio.cmd",
+      "stage": "studio/01-local"
+    },
+    {
+      "member": "studio.cjs",
+      "sha256": "02b4fa7b574edf07fe92d8ab3efc7a7a58779b72bb6c5c597d0fb03191d17077",
+      "bytes": 2078,
+      "time": [
+        2026,
+        12,
+        16,
+        21,
+        0,
+        24
+      ],
+      "source": "绯月Studio_本地版.zip!/studio.cjs",
+      "path": "studio/01-local/studio.cjs",
+      "stage": "studio/01-local"
     }
   ]
 }
