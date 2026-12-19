@@ -17,10 +17,11 @@
 | [眉眼校准](models/05-eye-alignment/) | 7 | 含修正前后对照及当时留存的颈部工程副本 | `models-05-eye-alignment` |
 | [眉毛微调](models/06-brows/) | 2 | 眉毛位置与预览 | `models-06-brows` |
 | [眉毛二次微调](models/07-brows-refined/) | 2 | 二次修正与预览 | `models-07-brows-refined` |
+| [鼠标跟随修正](models/08-tracking/) | 5 | 嘴唇校准前的跟随版本与斜转眨眼预览 | `models-08-tracking` |
 
 ## 完整性与范围
 
-本次归档共 7 个阶段、100 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
+本次归档共 8 个阶段、105 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
 
 最新版工作目录保留在本机。此处不包含聊天数据库、个人密钥、浏览器资料、语音运行环境或独立的模型权重。旧快捷方式以重建说明代替，保留软件设置所需的目标和工作目录。
 

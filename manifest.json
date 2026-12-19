@@ -49,6 +49,13 @@
       "note": "二次修正与预览",
       "tag": "models-07-brows-refined",
       "count": 2
+    },
+    {
+      "id": "models/08-tracking",
+      "title": "鼠标跟随修正",
+      "note": "嘴唇校准前的跟随版本与斜转眨眼预览",
+      "tag": "models-08-tracking",
+      "count": 5
     }
   ],
   "files": [
@@ -751,6 +758,41 @@
       "sha256": "0cdf08140a20bcbc25988d161862c6fd0a200b3ef0cc5e4176ebc541a669979f",
       "path": "models/07-brows-refined/眉毛二次微调预览.png",
       "stage": "models/07-brows-refined"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/半身动态工程_眉眼校准_鼠标跟随修正.psd2live",
+      "bytes": 23928407,
+      "sha256": "6f7415356f2840bef42dc69d4796c19dcd5a1cacb11373bf3dd55e3b610d5c9d",
+      "path": "models/08-tracking/半身动态工程_眉眼校准_鼠标跟随修正.psd2live",
+      "stage": "models/08-tracking"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/鼠标跟随_修正前.png",
+      "bytes": 3001489,
+      "sha256": "9dd7fa7ac838c8543beaafb51bf2308d16565df911f918efd4f48fc2882deca1",
+      "path": "models/08-tracking/鼠标跟随_修正前.png",
+      "stage": "models/08-tracking"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/鼠标跟随_修正后.png",
+      "bytes": 3001307,
+      "sha256": "399985e96bed1694b246c3f06bd5141cc8836f3e2297dc2de133c1c167493429",
+      "path": "models/08-tracking/鼠标跟随_修正后.png",
+      "stage": "models/08-tracking"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/鼠标跟随_平滑转头.png",
+      "bytes": 2996229,
+      "sha256": "42a2df1da057a9ac09ac3de703ab92f205f84f65529407e4ed0e14561a7c8a49",
+      "path": "models/08-tracking/鼠标跟随_平滑转头.png",
+      "stage": "models/08-tracking"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/鼠标跟随_斜转眨眼.png",
+      "bytes": 2963872,
+      "sha256": "4165d04743f068957a07cde4f7974ea2a9fd55d4c167caefacb1cdf04f360d6f",
+      "path": "models/08-tracking/鼠标跟随_斜转眨眼.png",
+      "stage": "models/08-tracking"
     }
   ]
 }
