@@ -28,6 +28,13 @@
       "note": "含最后一次单独导出的 Cubism 编辑工程",
       "tag": "models-04-neck",
       "count": 30
+    },
+    {
+      "id": "models/05-eye-alignment",
+      "title": "眉眼校准",
+      "note": "含修正前后对照及当时留存的颈部工程副本",
+      "tag": "models-05-eye-alignment",
+      "count": 7
     }
   ],
   "files": [
@@ -653,6 +660,55 @@
       "sha256": "9b7850b565e3c2edef7534fb62fa364285063c254b76d079328dc8ee747b9097",
       "path": "models/04-neck/运行模型/model.surprised.exp3.json",
       "stage": "models/04-neck"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/model.gif",
+      "bytes": 23654857,
+      "sha256": "44c8c993a33768fe12c074b550197d881491dd15404e366413016f6789a16859",
+      "path": "models/05-eye-alignment/model.gif",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/model.gif.report.json",
+      "bytes": 318,
+      "sha256": "218d14b6ab96774a142f0a94f8988c5677b8d3a520aada054f0cd5c00f597955",
+      "path": "models/05-eye-alignment/model.gif.report.json",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/修正前_眉眼对照.png",
+      "bytes": 608275,
+      "sha256": "70bafad5b256cebb6aa3af8f78167459f84f00d8474525369628bed1e87d9eec",
+      "path": "models/05-eye-alignment/修正前_眉眼对照.png",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/修正后_眉眼对照.png",
+      "bytes": 573845,
+      "sha256": "7dd212bcb83831007f9cef2bef64a314c97a586093d189b778db4a199070b49b",
+      "path": "models/05-eye-alignment/修正后_眉眼对照.png",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/半身动态工程_眉眼校准.psd2live",
+      "bytes": 20865624,
+      "sha256": "581e456cabe989d92cb253b820cc5242f5503b3e36dba4c48f36a58b39228e50",
+      "path": "models/05-eye-alignment/半身动态工程_眉眼校准.psd2live",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/半闭与极值自检.png",
+      "bytes": 1408461,
+      "sha256": "24de80f796dbe097bf62c0c1bf040e6b826fbd70eff08e8b6a742e851ac49a46",
+      "path": "models/05-eye-alignment/半闭与极值自检.png",
+      "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/备份/半身动态工程_颈部修正.psd2live",
+      "bytes": 19981276,
+      "sha256": "afdd495917f6fb97cf7876098c63d0f7eafa1c14485b486bf0bbda616640d902",
+      "path": "models/05-eye-alignment/备份/半身动态工程_颈部修正.psd2live",
+      "stage": "models/05-eye-alignment"
     }
   ]
 }

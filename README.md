@@ -14,10 +14,11 @@
 | [半身绑定](models/02-rig/) | 29 | 半身绑定、表情、动作与运行模型 | `models-02-rig` |
 | [眼口升级](models/03-eyes-mouth/) | 28 | 眼睛、嘴型及表情预览 | `models-03-eyes-mouth` |
 | [颈部修正](models/04-neck/) | 30 | 含最后一次单独导出的 Cubism 编辑工程 | `models-04-neck` |
+| [眉眼校准](models/05-eye-alignment/) | 7 | 含修正前后对照及当时留存的颈部工程副本 | `models-05-eye-alignment` |
 
 ## 完整性与范围
 
-本次归档共 4 个阶段、89 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
+本次归档共 5 个阶段、96 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
 
 最新版工作目录保留在本机。此处不包含聊天数据库、个人密钥、浏览器资料、语音运行环境或独立的模型权重。旧快捷方式以重建说明代替，保留软件设置所需的目标和工作目录。
 
