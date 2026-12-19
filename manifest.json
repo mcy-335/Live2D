@@ -70,6 +70,13 @@
       "note": "绯月桌宠 0.1.0，含原程序和修复记录",
       "tag": "pet-01-repair",
       "count": 16
+    },
+    {
+      "id": "pet/02-performance",
+      "title": "优化前",
+      "note": "绯月桌宠 0.1.1，含程序、源码和模型校验记录",
+      "tag": "pet-02-performance",
+      "count": 15
     }
   ],
   "files": [
@@ -919,6 +926,111 @@
       "sha256": "f35036b383243e250f4e8c4bf9615eaaf1d1ab87d9874c997c71ae140cb0b330",
       "path": "pet/01-repair/绯月桌宠.exe",
       "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/TTS_infer_pack/TTS.py",
+      "bytes": 92976,
+      "sha256": "1357148744371720a35619efd2a9303baed42901ec141dcaf04242632fe5c526",
+      "path": "pet/02-performance/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/TTS_infer_pack/TTS.py",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/app/Pet.cs",
+      "bytes": 26127,
+      "sha256": "a42528a58dc9b863fd8e9a6aa6e191d0079e60f657ea34d97e15989d012c53a0",
+      "path": "pet/02-performance/app/Pet.cs",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/backend/server.py",
+      "bytes": 8179,
+      "sha256": "590a8fad401e2fc4d0d1326d0fc6a9eb6a1c749eb718a531bae7b2577ec46c13",
+      "path": "pet/02-performance/backend/server.py",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/backend/store.py",
+      "bytes": 3828,
+      "sha256": "22e3675197510c200e7926cdae0e2a03e5ff3ad7c6eb6cc574dc0e9284ca2d51",
+      "path": "pet/02-performance/backend/store.py",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/backend/voice.py",
+      "bytes": 4097,
+      "sha256": "c8baa29ded89d4ea4595424bcb15b7df7bea104695d4757a1731a217043c5183",
+      "path": "pet/02-performance/backend/voice.py",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/FeiyuePet.exe",
+      "bytes": 874496,
+      "sha256": "7b52528d2087cfa1e9da9084479edc58c08229a0f50eb4ef89a98a41b2655f90",
+      "path": "pet/02-performance/FeiyuePet.exe",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/public/app.js",
+      "bytes": 19433,
+      "sha256": "ad7d37e31abcf9000c6fba784527578b327c529599d5c5abfe2653cafee714fb",
+      "path": "pet/02-performance/public/app.js",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/public/index.html",
+      "bytes": 4326,
+      "sha256": "852ff4e71ae7172f0e5981a1f1cefb4370f39c15ac774f4e3e54e650d248a0cc",
+      "path": "pet/02-performance/public/index.html",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/public/pet.css",
+      "bytes": 4518,
+      "sha256": "e13d9426dc1132d89a721fa91cd8850d512b35f5aea7b0fa81ec9d8fe9cabe89",
+      "path": "pet/02-performance/public/pet.css",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/public/pet.js",
+      "bytes": 7599,
+      "sha256": "de36bfca5773f93212b6192cfd77b1a16ef91b9b8f853a2fa3ebf9b843644661",
+      "path": "pet/02-performance/public/pet.js",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/README.md",
+      "bytes": 8712,
+      "sha256": "7c5d80881c91ba1a0e2bf8dffaa1c96916bd2829d14622637fe16fb7e1b01781",
+      "path": "pet/02-performance/README.md",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/优化与验收.md",
+      "bytes": 3125,
+      "sha256": "1a5a8b7ec6708e77bc4b4d34db4442beae38f3966265d107db80cc6e821b3d9d",
+      "path": "pet/02-performance/优化与验收.md",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/启动网页版.cmd",
+      "bytes": 272,
+      "sha256": "d67927db0486f50d097f0655589d1ceb25b1db6bd519d7ce2e550a773d749562",
+      "path": "pet/02-performance/启动网页版.cmd",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/模型原始校验.csv",
+      "bytes": 2837,
+      "sha256": "c25fc6d811d3778f9b1bc0ec8cbb65550f63d506d3057b7d4643355829de28f5",
+      "path": "pet/02-performance/模型原始校验.csv",
+      "stage": "pet/02-performance"
+    },
+    {
+      "source": "桌宠优化前备份_6d619f/绯月桌宠.exe",
+      "bytes": 874496,
+      "sha256": "7b52528d2087cfa1e9da9084479edc58c08229a0f50eb4ef89a98a41b2655f90",
+      "path": "pet/02-performance/绯月桌宠.exe",
+      "stage": "pet/02-performance"
     },
     {
       "member": "绯月Studio/界面预览.png",
