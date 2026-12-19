@@ -1,0 +1,9 @@
+* -text -filter -ident
+*.psd2live binary
+*.cmo3 binary
+*.can3 binary
+*.moc3 binary
+*.exe binary
+*.zip binary
+*.gif binary
+*.png binary
