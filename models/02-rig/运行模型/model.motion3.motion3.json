@@ -1,0 +1,141 @@
+{
+    "Version": 3,
+    "Meta": {
+        "Duration": 4.0,
+        "Fps": 30.0,
+        "FadeInTime": 0.25,
+        "FadeOutTime": 0.25,
+        "Loop": false,
+        "AreBeziersRestricted": true,
+        "CurveCount": 6,
+        "TotalSegmentCount": 25,
+        "TotalPointCount": 31,
+        "UserDataCount": 0,
+        "TotalUserDataSize": 0
+    },
+    "Curves": [
+        {
+            "Target": "Parameter",
+            "Id": "ParamLipMotion",
+            "Segments": [
+                0.0,
+                0.0,
+                0,
+                2.33,
+                0.0,
+                0,
+                2.51,
+                0.6,
+                0,
+                2.68,
+                0.0,
+                0,
+                2.89,
+                0.42,
+                0,
+                3.15,
+                0.0,
+                0,
+                4.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamLipForm",
+            "Segments": [
+                0.0,
+                0.0,
+                0,
+                3.1,
+                0.55,
+                0,
+                3.5,
+                0.55,
+                0,
+                4.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeLOpen",
+            "Segments": [
+                0.0,
+                1.0,
+                0,
+                0.5,
+                1.0,
+                0,
+                0.63,
+                0.0,
+                0,
+                0.76,
+                1.0,
+                0,
+                3.98,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamEyeROpen",
+            "Segments": [
+                0.0,
+                1.0,
+                0,
+                0.96,
+                1.0,
+                0,
+                1.09,
+                0.0,
+                0,
+                1.22,
+                1.0,
+                0,
+                3.98,
+                1.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowLY",
+            "Segments": [
+                0.0,
+                0.0,
+                0,
+                1.7,
+                0.66,
+                0,
+                2.05,
+                0.66,
+                0,
+                2.4,
+                0.0,
+                0,
+                4.0,
+                0.0
+            ]
+        },
+        {
+            "Target": "Parameter",
+            "Id": "ParamBrowRY",
+            "Segments": [
+                0.0,
+                0.0,
+                0,
+                1.7,
+                -0.4,
+                0,
+                2.05,
+                -0.4,
+                0,
+                2.4,
+                0.0,
+                0,
+                4.0,
+                0.0
+            ]
+        }
+    ]
+}
