@@ -42,6 +42,13 @@
       "note": "眉毛位置与预览",
       "tag": "models-06-brows",
       "count": 2
+    },
+    {
+      "id": "models/07-brows-refined",
+      "title": "眉毛二次微调",
+      "note": "二次修正与预览",
+      "tag": "models-07-brows-refined",
+      "count": 2
     }
   ],
   "files": [
@@ -730,6 +737,20 @@
       "sha256": "7d2162f8fd85f85571cfe075e2a04607d4095074bfda910d55f7b5515cc2b35b",
       "path": "models/06-brows/眉毛微调预览.png",
       "stage": "models/06-brows"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/半身动态工程_眉眼校准_眉毛二次微调.psd2live",
+      "bytes": 21706510,
+      "sha256": "310768d27fc19477d610ed520520f0590372be6b77da21ec7a8e2b5d6eaec0b4",
+      "path": "models/07-brows-refined/半身动态工程_眉眼校准_眉毛二次微调.psd2live",
+      "stage": "models/07-brows-refined"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/眉毛二次微调预览.png",
+      "bytes": 573920,
+      "sha256": "0cdf08140a20bcbc25988d161862c6fd0a200b3ef0cc5e4176ebc541a669979f",
+      "path": "models/07-brows-refined/眉毛二次微调预览.png",
+      "stage": "models/07-brows-refined"
     }
   ]
 }
