@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>绯月桌宠 · 阿蕾奇诺</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%231e745c' width='32' height='32' rx='9'/%3E%3Cpath fill='white' d='M16 3Q16 16 29 16Q16 16 16 29Q16 16 3 16Q16 16 16 3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="pet.css">
+<script defer src="vendor/core5.js"></script><script defer src="vendor/pixi.min.js"></script><script defer src="vendor/cubism4.min.js"></script><script defer src="vendor/lucide.min.js"></script><script defer src="app.js"></script><script defer src="pet.js"></script></head>
+<body>
+<canvas id="back"></canvas><canvas id="stage" aria-label="阿蕾奇诺 Live2D 舞台"></canvas>
+<header class="panel">
+<h1>绯月 <strong>Studio</strong></h1>
+<nav class="segment" id="modes"><button class="active">光标跟随</button><button>演示</button><button>面捕</button><button>手动</button></nav>
+<div class="tools">
+<button id="panels" title="收起侧栏 (H)"><i data-lucide="grid-2x2"></i></button>
+<button id="scene" title="切换背景"><i data-lucide="image"></i></button>
+<button id="snap" title="保存舞台 PNG"><i data-lucide="camera"></i></button>
+<button id="theme" title="切换深浅色"><i data-lucide="moon"></i></button>
+</div></header>
+<div id="pop" class="panel" hidden><div id="swatches"></div>
+<button id="upload"><i data-lucide="image-plus"></i> 本地图片</button><input id="file" type="file" accept="image/png,image/jpeg,image/webp" hidden></div>
+<aside id="left">
+<section class="panel"><h2>表情</h2><div id="expressions"></div><div id="vowels"></div></section>
+<section class="panel capture"><h2>面捕 <small id="status">未开启</small></h2>
+<div id="preview" hidden><video id="video" playsinline muted></video><canvas id="dots" width="320" height="240"></canvas></div>
+<button id="camera"><i data-lucide="camera"></i><span>开启摄像头</span></button>
+<label>隐私点云模式<input type="checkbox" id="privacy"></label>
+<label>麦克风口型<input type="checkbox" id="mic"></label>
+</section>
+</aside>
+<aside id="right" class="panel">
+<nav id="tabs" class="segment"><button class="active">参数</button><button>图层</button><button>物理</button></nav>
+<div id="filters"></div><div id="rows"></div>
+<footer><i data-lucide="circle-help"></i><span id="hint">双击滑杆恢复默认值</span><button id="reset" title="重置参数"><i data-lucide="rotate-ccw"></i></button></footer>
+</aside>
+<div id="zoom" class="panel"><button id="minus" title="缩小"><i data-lucide="minus"></i></button><b id="scale">100%</b><button id="plus" title="放大"><i data-lucide="plus"></i></button><em></em><button id="fit" title="回到初始位置"><i data-lucide="scan"></i></button><small id="fps">— FPS</small></div>
+<div id="loading">正在载入阿蕾奇诺…</div><div id="toast" role="status" hidden></div>
+
+<!-- 桌宠模式界面 -->
+<div id="pet-ui" hidden>
+  <div id="pet-bubble" hidden><span id="pet-bubble-text"></span></div>
+  <div id="pet-typing" hidden>正在思考…</div>
+  <div id="pet-bar">
+    <button id="pet-open-settings" title="设置"><i data-lucide="settings"></i></button>
+    <input id="pet-input" type="text" maxlength="2000" placeholder="和绯月说点什么…" autocomplete="off" spellcheck="false">
+    <button id="pet-send" title="发送 (Enter)"><i data-lucide="send"></i></button>
+  </div>
+</div>
+<div id="pet-settings" hidden>
+  <div class="pet-card">
+    <h2>绯月桌宠 · 设置<button id="pet-settings-close" title="关闭">×</button></h2>
+    <label>名字<input id="set-name" type="text"></label>
+    <label>人设（system prompt）<textarea id="set-persona" rows="6"></textarea></label>
+    <label>开场白<input id="set-greeting" type="text"></label>
+    <label>DeepSeek API Key<input id="set-key" type="password" autocomplete="off" placeholder="sk-...（只保存在本机）"></label>
+    <label>模型<input id="set-model" type="text"></label>
+    <div class="pet-actions">
+      <button id="set-clear">清空记忆</button>
+      <button id="set-save">保存</button>
+    </div>
+  </div>
+</div>
+</body></html>

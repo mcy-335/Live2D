@@ -63,6 +63,13 @@
       "note": "早期网页包和启动脚本，14 个第三方依赖由本地 Studio 提供",
       "tag": "studio-01-local",
       "count": 30
+    },
+    {
+      "id": "pet/01-repair",
+      "title": "修复前",
+      "note": "绯月桌宠 0.1.0，含原程序和修复记录",
+      "tag": "pet-01-repair",
+      "count": 16
     }
   ],
   "files": [
@@ -800,6 +807,118 @@
       "sha256": "4165d04743f068957a07cde4f7974ea2a9fd55d4c167caefacb1cdf04f360d6f",
       "path": "models/08-tracking/鼠标跟随_斜转眨眼.png",
       "stage": "models/08-tracking"
+    },
+    {
+      "source": "桌宠修复备份_781b/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/configs/tts_infer_pet.yaml",
+      "bytes": 3196,
+      "sha256": "07d1350432735d45c956149fe8398841c1048c9f1104a41469d673a543c83563",
+      "path": "pet/01-repair/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/configs/tts_infer_pet.yaml",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/TTS_infer_pack/TextPreprocessor.py",
+      "bytes": 10072,
+      "sha256": "5de153c6114bdbc4d9c225ae17319f21e21d3fcf224dd81470010d80fe65b0e2",
+      "path": "pet/01-repair/.gpt_sovits/GPT-SoVITS-main/GPT_SoVITS/TTS_infer_pack/TextPreprocessor.py",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/app/build.ps1",
+      "bytes": 3839,
+      "sha256": "c25888b22f7a4e854a31aea22dd8f6fc11a89449027428e6910ed8c74c14fdb4",
+      "path": "pet/01-repair/app/build.ps1",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/app/Pet.cs",
+      "bytes": 25085,
+      "sha256": "53bcb21cbc0e598250d30c64f5944dd93eef6228e0a52fec29d711c973ee8095",
+      "path": "pet/01-repair/app/Pet.cs",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/backend/brain.py",
+      "bytes": 4209,
+      "sha256": "7de506a662ec24dd4894162b42e7095f11251f89d843e3aa936e6639e6a46476",
+      "path": "pet/01-repair/backend/brain.py",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/backend/server.py",
+      "bytes": 7543,
+      "sha256": "2ec88a32245ac97856b95b0a0122a05bb813f02d0f3bbd17a54740f3ab282975",
+      "path": "pet/01-repair/backend/server.py",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/backend/store.py",
+      "bytes": 3519,
+      "sha256": "2a12aa65bedca99e93846f12f09a5c1b9e725e5093d6b186e0f3947afa7cf2d7",
+      "path": "pet/01-repair/backend/store.py",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/backend/voice.py",
+      "bytes": 4080,
+      "sha256": "bf4e8e8966556e40d6a99b5d9f6b2e1b87712b6c7ad610a039a4188512023cdf",
+      "path": "pet/01-repair/backend/voice.py",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/FeiyuePet.exe",
+      "bytes": 873472,
+      "sha256": "f35036b383243e250f4e8c4bf9615eaaf1d1ab87d9874c997c71ae140cb0b330",
+      "path": "pet/01-repair/FeiyuePet.exe",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/gpt-sovits-setup.md",
+      "bytes": 7216,
+      "sha256": "a37222f9bb770ae392b589a4559c471167683c6494b1b934a456a23de5722dd6",
+      "path": "pet/01-repair/gpt-sovits-setup.md",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/petdata/window.txt",
+      "bytes": 10,
+      "sha256": "70343759f5a08a864706c7d22e90aceef8525374b10a28e97c1ef155c397de1d",
+      "path": "pet/01-repair/petdata/window.txt",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/public/index.html",
+      "bytes": 4326,
+      "sha256": "852ff4e71ae7172f0e5981a1f1cefb4370f39c15ac774f4e3e54e650d248a0cc",
+      "path": "pet/01-repair/public/index.html",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/public/pet.js",
+      "bytes": 7630,
+      "sha256": "ed5ee7015100e7fffb5caa8c8b47c1a3fc602de39d5adb1a46051b66dd939566",
+      "path": "pet/01-repair/public/pet.js",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/README.md",
+      "bytes": 8685,
+      "sha256": "df8cd32d9c2be7bd21cc2db4b6b243cfee27e32b0babfa9a596dcff1e03de130",
+      "path": "pet/01-repair/README.md",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/修复记录.md",
+      "bytes": 2241,
+      "sha256": "30973cdf06eb01d523fa0e147c68c53f8c12ac63b670260fd0f20dc144dd24db",
+      "path": "pet/01-repair/修复记录.md",
+      "stage": "pet/01-repair"
+    },
+    {
+      "source": "桌宠修复备份_781b/绯月桌宠.exe",
+      "bytes": 873472,
+      "sha256": "f35036b383243e250f4e8c4bf9615eaaf1d1ab87d9874c997c71ae140cb0b330",
+      "path": "pet/01-repair/绯月桌宠.exe",
+      "stage": "pet/01-repair"
     },
     {
       "member": "绯月Studio/界面预览.png",
