@@ -35,6 +35,13 @@
       "note": "含修正前后对照及当时留存的颈部工程副本",
       "tag": "models-05-eye-alignment",
       "count": 7
+    },
+    {
+      "id": "models/06-brows",
+      "title": "眉毛微调",
+      "note": "眉毛位置与预览",
+      "tag": "models-06-brows",
+      "count": 2
     }
   ],
   "files": [
@@ -709,6 +716,20 @@
       "sha256": "afdd495917f6fb97cf7876098c63d0f7eafa1c14485b486bf0bbda616640d902",
       "path": "models/05-eye-alignment/备份/半身动态工程_颈部修正.psd2live",
       "stage": "models/05-eye-alignment"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/半身动态工程_眉眼校准_眉毛微调.psd2live",
+      "bytes": 21276434,
+      "sha256": "1b6f9e563bf773a317035d1db995855a483066b084aa48d160a0f74b4bda62c3",
+      "path": "models/06-brows/半身动态工程_眉眼校准_眉毛微调.psd2live",
+      "stage": "models/06-brows"
+    },
+    {
+      "source": "PSD2Live_眉眼校准/眉毛微调预览.png",
+      "bytes": 573952,
+      "sha256": "7d2162f8fd85f85571cfe075e2a04607d4095074bfda910d55f7b5515cc2b35b",
+      "path": "models/06-brows/眉毛微调预览.png",
+      "stage": "models/06-brows"
     }
   ]
 }
