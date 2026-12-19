@@ -84,6 +84,13 @@
       "note": "人设与设计手记",
       "tag": "pet-03-persona",
       "count": 2
+    },
+    {
+      "id": "pet/04-rename",
+      "title": "更名前",
+      "note": "绯月桌宠 0.1.2，含角色配置和旧快捷方式重建说明",
+      "tag": "pet-04-rename",
+      "count": 14
     }
   ],
   "files": [
@@ -1052,6 +1059,104 @@
       "sha256": "fc18d307f33e47fd52d30710836c0e991053af4a8b8cfbe3bfdd337b07ca3fd1",
       "path": "pet/03-persona/设计手记.md",
       "stage": "pet/03-persona"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/app/app.manifest",
+      "bytes": 798,
+      "sha256": "2b9f9af9bd174269795119bdae77d1ac79f44073c89907a6b86b17c381d57f1c",
+      "path": "pet/04-rename/app/app.manifest",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/app/build.ps1",
+      "bytes": 3849,
+      "sha256": "39f252ab224faa7557cea66a69be0e9e5cb32d0755894b52a879e3f9432a7f48",
+      "path": "pet/04-rename/app/build.ps1",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/app/Pet.cs",
+      "bytes": 25505,
+      "sha256": "9f8fcb2a982fb2f1b966a2415ed1658038bbe06a06df698330df6018a829f4e9",
+      "path": "pet/04-rename/app/Pet.cs",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/backend/brain.py",
+      "bytes": 4316,
+      "sha256": "d0c88d0880eabb8d4175ed991f09f6bd7c437cba3e476e8e80b30b7e0f100f0b",
+      "path": "pet/04-rename/backend/brain.py",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/backend/server.py",
+      "bytes": 9627,
+      "sha256": "6e786421148f29ba193aa596eb5d2889b0e6eabde366bd1c4107b8d56e9ddd4d",
+      "path": "pet/04-rename/backend/server.py",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/data/characters/feiyue/character.json",
+      "bytes": 654,
+      "sha256": "e16cbdbc218230cbee79a10ae9656700d3b527c36090b805b6ec44e1a5fc22bf",
+      "path": "pet/04-rename/data/characters/feiyue/character.json",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/FeiyuePet.exe",
+      "bytes": 874496,
+      "sha256": "5175f360ab92e20ca9cf82aae83405cccf2db85d8766fb3b996f170a8a87a929",
+      "path": "pet/04-rename/FeiyuePet.exe",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/public/app.js",
+      "bytes": 19897,
+      "sha256": "82dc59e1eeff014c51abe7c3017cc4ad9273becec1c4abca6ff3be7c45acb0ce",
+      "path": "pet/04-rename/public/app.js",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/public/index.html",
+      "bytes": 4326,
+      "sha256": "852ff4e71ae7172f0e5981a1f1cefb4370f39c15ac774f4e3e54e650d248a0cc",
+      "path": "pet/04-rename/public/index.html",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/public/pet.js",
+      "bytes": 9452,
+      "sha256": "74a9ec2d2bdd7a86cb5770809e5a31f0bff7c97df46f139a373b276d7a6d4739",
+      "path": "pet/04-rename/public/pet.js",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/README.md",
+      "bytes": 9675,
+      "sha256": "cb7bcbc6ebe64a4bca3cd0449d37fc810ccfb14ad8a7a34f1edd780c7084e487",
+      "path": "pet/04-rename/README.md",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/启动绯月桌宠.cmd",
+      "bytes": 49,
+      "sha256": "655e52fcc05c66da01aa877f6ba5838870e9ebe5b94a2f456a1b77c9f0bba5fb",
+      "path": "pet/04-rename/启动绯月桌宠.cmd",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/绯月桌宠.exe",
+      "bytes": 874496,
+      "sha256": "5175f360ab92e20ca9cf82aae83405cccf2db85d8766fb3b996f170a8a87a929",
+      "path": "pet/04-rename/绯月桌宠.exe",
+      "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺更名前备份_8df38b/还原说明.md",
+      "bytes": 767,
+      "sha256": "d8ca254c2e13ba90f5c3d702c42d343b70ceafb416192fbab7eecd9dbc9d28e4",
+      "path": "pet/04-rename/还原说明.md",
+      "stage": "pet/04-rename"
     },
     {
       "member": "绯月Studio/界面预览.png",
