@@ -91,6 +91,13 @@
       "note": "绯月桌宠 0.1.2，含角色配置和旧快捷方式重建说明",
       "tag": "pet-04-rename",
       "count": 14
+    },
+    {
+      "id": "pet/05-streaming",
+      "title": "流式语音前",
+      "note": "0.1.3 阶段，含语音、服务端和页面文件",
+      "tag": "pet-05-streaming",
+      "count": 10
     }
   ],
   "files": [
@@ -1157,6 +1164,76 @@
       "sha256": "d8ca254c2e13ba90f5c3d702c42d343b70ceafb416192fbab7eecd9dbc9d28e4",
       "path": "pet/04-rename/还原说明.md",
       "stage": "pet/04-rename"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/backend/brain.py",
+      "bytes": 4301,
+      "sha256": "d24afaffa1eb8b53682c94590572fbbf83922dffe7ca1b63224b5686ec3c09c5",
+      "path": "pet/05-streaming/backend/brain.py",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/backend/server.py",
+      "bytes": 9639,
+      "sha256": "30047b51642ca9faf57d986b1d3275f514839561765a78cdcdd1975e8f0a4cfe",
+      "path": "pet/05-streaming/backend/server.py",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/backend/store.py",
+      "bytes": 3828,
+      "sha256": "22e3675197510c200e7926cdae0e2a03e5ff3ad7c6eb6cc574dc0e9284ca2d51",
+      "path": "pet/05-streaming/backend/store.py",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/backend/voice.py",
+      "bytes": 4456,
+      "sha256": "892d22bb6efa7011b930e05d81ce110872e5655c3a2bc8f22d12fdad7ca2bd29",
+      "path": "pet/05-streaming/backend/voice.py",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/backend/voice_runtime.py",
+      "bytes": 5689,
+      "sha256": "26893cd55438197cbe97999fe66aabb98b9bb0bca37efc51e66edea600b1b4e9",
+      "path": "pet/05-streaming/backend/voice_runtime.py",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/data/config.json",
+      "bytes": 658,
+      "sha256": "d169375bb41a7722aab2794b487fb651e2cd3d1241153d15aa554e00cae7b9be",
+      "path": "pet/05-streaming/data/config.json",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/public/index.html",
+      "bytes": 4334,
+      "sha256": "2c14382bd19b07ea220c6dfc9eb0a3c0a9a1f7b5dc2ff9cc84beedc7eed1544b",
+      "path": "pet/05-streaming/public/index.html",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/public/pet.js",
+      "bytes": 9478,
+      "sha256": "013a03e4976d1986b2b28773e83d361b5b822e9b575b2906b81cbeb7167bf206",
+      "path": "pet/05-streaming/public/pet.js",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/README.md",
+      "bytes": 10150,
+      "sha256": "05915a1a29553071293bf30efe862371762918b45c076871590a48c2f31ee1f5",
+      "path": "pet/05-streaming/README.md",
+      "stage": "pet/05-streaming"
+    },
+    {
+      "source": "阿蕾奇诺流式语音前备份_20261219_163748/tests/test_voice_runtime.py",
+      "bytes": 4002,
+      "sha256": "190a697ffdf92631b90ff9cbececaaa7d9e88b0fbc6f79384b817c0e7c18cede",
+      "path": "pet/05-streaming/tests/test_voice_runtime.py",
+      "stage": "pet/05-streaming"
     },
     {
       "member": "绯月Studio/界面预览.png",

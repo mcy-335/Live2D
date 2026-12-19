@@ -1,0 +1,26 @@
+{
+  "deepseek": {
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "temperature": 0.9,
+    "max_tokens": 600
+  },
+  "gpt_sovits": {
+    "enabled": true,
+    "endpoint": "http://127.0.0.1:9880",
+    "ref_audio": "data/voice/gpt_sovits/reference_003.wav",
+    "prompt_text": "孩子们在做什么？算了，由他们去吧。",
+    "prompt_lang": "zh",
+    "text_lang": "zh",
+    "text_split_method": "cut5",
+    "speed_factor": 1.0,
+    "top_k": 15,
+    "top_p": 1.0,
+    "temperature": 1.0,
+    "repetition_penalty": 1.35,
+    "startup_wait": 150
+  },
+  "files": {
+    "character": "data/characters/feiyue/character.json"
+  }
+}
