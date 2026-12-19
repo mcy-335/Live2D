@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "stages": [
+    {
+      "id": "models/01-import",
+      "title": "导入验收",
+      "note": "最初的 Cubism 编辑工程及导入记录",
+      "tag": "models-01-import",
+      "count": 2
+    }
+  ],
+  "files": [
+    {
+      "source": "PSD2Live_导入验收/model.cmo3",
+      "bytes": 13992220,
+      "sha256": "801d69ffb6140563e7cf2bd0f2dddec3ad4410e9bfc93546fac53e45d2d0ae86",
+      "path": "models/01-import/model.cmo3",
+      "stage": "models/01-import"
+    },
+    {
+      "source": "PSD2Live_导入验收/model.psd2live.json",
+      "bytes": 3053,
+      "sha256": "f7525fcb6828a4422ed61fa353260c96bc91c6f87dbbd2caf80cee302ace4e1b",
+      "path": "models/01-import/model.psd2live.json",
+      "stage": "models/01-import"
+    }
+  ]
+}
