@@ -1,0 +1,32 @@
+{
+    "Type": "Live2D Expression",
+    "FadeInTime": 0.24,
+    "FadeOutTime": 0.32,
+    "Parameters": [
+        {
+            "Id": "ParamBrowLY",
+            "Value": -0.42,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "ParamBrowRY",
+            "Value": -0.3,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "ParamEyeLOpen",
+            "Value": 0.82,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "ParamEyeROpen",
+            "Value": 0.82,
+            "Blend": "Overwrite"
+        },
+        {
+            "Id": "ParamClosedSmile",
+            "Value": 0.0,
+            "Blend": "Overwrite"
+        }
+    ]
+}

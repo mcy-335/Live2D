@@ -14,6 +14,13 @@
       "note": "半身绑定、表情、动作与运行模型",
       "tag": "models-02-rig",
       "count": 29
+    },
+    {
+      "id": "models/03-eyes-mouth",
+      "title": "眼口升级",
+      "note": "眼睛、嘴型及表情预览",
+      "tag": "models-03-eyes-mouth",
+      "count": 28
     }
   ],
   "files": [
@@ -233,6 +240,202 @@
       "sha256": "9b7850b565e3c2edef7534fb62fa364285063c254b76d079328dc8ee747b9097",
       "path": "models/02-rig/运行模型/model.surprised.exp3.json",
       "stage": "models/02-rig"
+    },
+    {
+      "source": "PSD2Live_眼口升级/Cubism/model.can3",
+      "bytes": 18819,
+      "sha256": "68dc5e6005201b5b6d6363114d4df39aed4aece40fd3bcf479978b798c57a668",
+      "path": "models/03-eyes-mouth/Cubism/model.can3",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/Cubism/model.cmo3",
+      "bytes": 15715363,
+      "sha256": "265826805652439949a18d34dcdd5349584ca93c41146fb01e95e9c8914ec9ae",
+      "path": "models/03-eyes-mouth/Cubism/model.cmo3",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/Cubism/model.cmo3.report.json",
+      "bytes": 1846,
+      "sha256": "92076a875170a8b29ab2c25d0590a0ccb090c4ce59f8192be9609eff4855dd1c",
+      "path": "models/03-eyes-mouth/Cubism/model.cmo3.report.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/动画预览/model.gif",
+      "bytes": 11870298,
+      "sha256": "1d2f02b9a8b5c6697f389358e0907b71e8270054e35bff8f8cf168e2187a5ae4",
+      "path": "models/03-eyes-mouth/动画预览/model.gif",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/动画预览/model.gif.report.json",
+      "bytes": 318,
+      "sha256": "218d14b6ab96774a142f0a94f8988c5677b8d3a520aada054f0cd5c00f597955",
+      "path": "models/03-eyes-mouth/动画预览/model.gif.report.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/半身动态工程_眼口升级.psd2live",
+      "bytes": 19767771,
+      "sha256": "561a9fbd47eb4ad9e93025df6bad2491d5af18d8bdaa395d6287a61bf9d3c007",
+      "path": "models/03-eyes-mouth/半身动态工程_眼口升级.psd2live",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/眼口姿势预览.png",
+      "bytes": 1964273,
+      "sha256": "ffec13015842c55d633c4611695330c029211f6037ae6f13f3fe0eaed44d9298",
+      "path": "models/03-eyes-mouth/眼口姿势预览.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_00.png",
+      "bytes": 1179870,
+      "sha256": "abcd1f615548571e68a5a903dccded9a5e2aeb8048cd08bfa54afb958b93c649",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_00.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_01.png",
+      "bytes": 124864,
+      "sha256": "216dbe2afead3d139dc18d69e8906c7286be351f5ee430d6912fb3ab5ff53ac0",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_01.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_02.png",
+      "bytes": 1639881,
+      "sha256": "a9b18c9d922de99201f75a7844ff52ab66a333595bffb2965bfa2cd05cb2689d",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_02.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_03.png",
+      "bytes": 301451,
+      "sha256": "3ba3cb975f1996b1396e7b8c224b261f668df1cd19dc9084ec63cc10bb17a754",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_03.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_04.png",
+      "bytes": 609265,
+      "sha256": "e3ba5885ef8043fae6292331444f528068afc4613d98147d2bb3deb9724b75bc",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_04.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_05.png",
+      "bytes": 2765716,
+      "sha256": "03fac0572807cb86bb2a3d9f596363a560858f22120a364687a58887d49f0bfe",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_05.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.4096/texture_06.png",
+      "bytes": 717629,
+      "sha256": "273c5f66285d0a9d438cbfa6e54e0b19f583f3377e3dd87d62a4b2724ffbc497",
+      "path": "models/03-eyes-mouth/运行模型/model.4096/texture_06.png",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.angry.exp3.json",
+      "bytes": 669,
+      "sha256": "98bacc260d618079f916df94f201c22d8ccde920c029c01fc793ae4dd670e756",
+      "path": "models/03-eyes-mouth/运行模型/model.angry.exp3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.cdi3.json",
+      "bytes": 8594,
+      "sha256": "90594d18a01f8d56360f03e0ef02e98a85d90703ccb927edf2ad2035ff410434",
+      "path": "models/03-eyes-mouth/运行模型/model.cdi3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.focused.exp3.json",
+      "bytes": 689,
+      "sha256": "fae5aebb7a34e3285b195e76c81af8254e702e4012a1ac71f1f9c6ae6cf6f461",
+      "path": "models/03-eyes-mouth/运行模型/model.focused.exp3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.moc3",
+      "bytes": 1237760,
+      "sha256": "cd3655798909ad90d111a477fc9672eeeb15395d3f936bccb23d218c0cf2e119",
+      "path": "models/03-eyes-mouth/运行模型/model.moc3",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.moc3.report.json",
+      "bytes": 14670,
+      "sha256": "d16d5c49b4f3b6b04336ed645db200f94be20d4a397b9880bce2ca1cb7131066",
+      "path": "models/03-eyes-mouth/运行模型/model.moc3.report.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.model3.json",
+      "bytes": 1216,
+      "sha256": "beed61c133495477abf6f3dee102f7b59b431381820015a86062878d88d092a5",
+      "path": "models/03-eyes-mouth/运行模型/model.model3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.motion.motion3.json",
+      "bytes": 8374,
+      "sha256": "7fe8803ac1aba3627a92d5ee5b54f8f35a072f7a57ac9e716ce43eacace8526b",
+      "path": "models/03-eyes-mouth/运行模型/model.motion.motion3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.motion2.motion3.json",
+      "bytes": 4762,
+      "sha256": "31be5022a2438d301ef6030dc93dbf705c97ed2f71ff58bf390f529436d98a90",
+      "path": "models/03-eyes-mouth/运行模型/model.motion2.motion3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.motion3.motion3.json",
+      "bytes": 6871,
+      "sha256": "790aa095d5a8762758eb82a4c2ce3d74c2abee5b5244734a810d046ca50bfb58",
+      "path": "models/03-eyes-mouth/运行模型/model.motion3.motion3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.physics3.json",
+      "bytes": 52801,
+      "sha256": "c8084345799c9d59015afc9e8d6aea3dabaa1ab10604d40ec16bd49550cb55a7",
+      "path": "models/03-eyes-mouth/运行模型/model.physics3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.sad.exp3.json",
+      "bytes": 671,
+      "sha256": "e0f88d2ce01fa6f4718051ec6a15c803d70064011cf370cee15e50bf19978c82",
+      "path": "models/03-eyes-mouth/运行模型/model.sad.exp3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.smile.exp3.json",
+      "bytes": 668,
+      "sha256": "59e6869c12dad404623dc587086b79909262b1d027bdcf1a27a58aa8c2d50377",
+      "path": "models/03-eyes-mouth/运行模型/model.smile.exp3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.soft_smile.exp3.json",
+      "bytes": 686,
+      "sha256": "9d29a893256a2b322d3870728e10f0f843f9a7d69912db36465ee7507cea42e2",
+      "path": "models/03-eyes-mouth/运行模型/model.soft_smile.exp3.json",
+      "stage": "models/03-eyes-mouth"
+    },
+    {
+      "source": "PSD2Live_眼口升级/运行模型/model.surprised.exp3.json",
+      "bytes": 669,
+      "sha256": "9b7850b565e3c2edef7534fb62fa364285063c254b76d079328dc8ee747b9097",
+      "path": "models/03-eyes-mouth/运行模型/model.surprised.exp3.json",
+      "stage": "models/03-eyes-mouth"
     }
   ]
 }
