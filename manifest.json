@@ -77,6 +77,13 @@
       "note": "绯月桌宠 0.1.1，含程序、源码和模型校验记录",
       "tag": "pet-02-performance",
       "count": 15
+    },
+    {
+      "id": "pet/03-persona",
+      "title": "绯月人设草案",
+      "note": "人设与设计手记",
+      "tag": "pet-03-persona",
+      "count": 2
     }
   ],
   "files": [
@@ -1031,6 +1038,20 @@
       "sha256": "7b52528d2087cfa1e9da9084479edc58c08229a0f50eb4ef89a98a41b2655f90",
       "path": "pet/02-performance/绯月桌宠.exe",
       "stage": "pet/02-performance"
+    },
+    {
+      "source": "绯月人设草案/绯月人设.txt",
+      "bytes": 2665,
+      "sha256": "6802f516b3c3a4041308838f1350578c18326975a37c2c91374ac4d3fb3846c7",
+      "path": "pet/03-persona/绯月人设.txt",
+      "stage": "pet/03-persona"
+    },
+    {
+      "source": "绯月人设草案/设计手记.md",
+      "bytes": 4176,
+      "sha256": "fc18d307f33e47fd52d30710836c0e991053af4a8b8cfbe3bfdd337b07ca3fd1",
+      "path": "pet/03-persona/设计手记.md",
+      "stage": "pet/03-persona"
     },
     {
       "member": "绯月Studio/界面预览.png",

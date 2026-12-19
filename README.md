@@ -31,10 +31,11 @@
 |---|---:|---|---|
 | [修复前](pet/01-repair/) | 16 | 绯月桌宠 0.1.0，含原程序和修复记录 | `pet-01-repair` |
 | [优化前](pet/02-performance/) | 15 | 绯月桌宠 0.1.1，含程序、源码和模型校验记录 | `pet-02-performance` |
+| [绯月人设草案](pet/03-persona/) | 2 | 人设与设计手记 | `pet-03-persona` |
 
 ## 完整性与范围
 
-本次归档共 11 个阶段、166 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
+本次归档共 12 个阶段、168 个原文件。用 `python verify.py` 检查每个文件的字节数和 SHA-256。可在 [manifest.json](manifest.json) 中按 `source` 找到原相对路径，按 `path` 找到归档位置。
 
 最新版工作目录保留在本机。此处不包含聊天数据库、个人密钥、浏览器资料、语音运行环境或独立的模型权重。旧快捷方式以重建说明代替，保留软件设置所需的目标和工作目录。
 
