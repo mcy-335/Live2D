@@ -105,6 +105,13 @@
       "note": "0.1.4 阶段，含服务端、试验脚本和页面文件",
       "tag": "pet-06-models",
       "count": 20
+    },
+    {
+      "id": "pet/07-drag",
+      "title": "拖动修复前",
+      "note": "0.1.5 阶段，桌面壳沿用 0.1.3 版本号",
+      "tag": "pet-07-drag",
+      "count": 12
     }
   ],
   "files": [
@@ -1381,6 +1388,90 @@
       "sha256": "7f47e29429cf31d0c9e1eec94f66f647a37d71ca609f5625a196684e34640a7a",
       "path": "pet/06-models/tests/test_voice_runtime.py",
       "stage": "pet/06-models"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/app/app.manifest",
+      "bytes": 802,
+      "sha256": "e08cc49b723362d0e380eb18e787fcf59d871c533d9fb5ff554b519b83617b52",
+      "path": "pet/07-drag/app/app.manifest",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/app/build.ps1",
+      "bytes": 3883,
+      "sha256": "c087836fb98557e58bcde6baa25fa9d57024ed55979b831502b718452484fa95",
+      "path": "pet/07-drag/app/build.ps1",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/app/Pet.cs",
+      "bytes": 25547,
+      "sha256": "84290ecf5b47871614121b2a519e88d099ac1b416a54b3ca8e52d0d3248e080a",
+      "path": "pet/07-drag/app/Pet.cs",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/ArlecchinoPet.exe",
+      "bytes": 874496,
+      "sha256": "41aca7c6caafa26f23983b6a4e6f5f8b8ea30b2e36d1586be081cf37afb72cc5",
+      "path": "pet/07-drag/ArlecchinoPet.exe",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/public/app.js",
+      "bytes": 19903,
+      "sha256": "4a593fa5ea5d9c000fa9120c78edc393d8f0345b8db15f501d24981c06b051d3",
+      "path": "pet/07-drag/public/app.js",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/public/index.html",
+      "bytes": 5825,
+      "sha256": "142fa14bde31951a02b883f05f832b4faefe56b56a871150609e1db84b7a7d1f",
+      "path": "pet/07-drag/public/index.html",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/public/pet.css",
+      "bytes": 6613,
+      "sha256": "6b6e2780185325af7b0d2db76a5a785db969e7fde53166928996da072cbb9c69",
+      "path": "pet/07-drag/public/pet.css",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/public/pet.js",
+      "bytes": 15532,
+      "sha256": "1be122c1b0a010a1d76d77f91f45b57faf7a0fcee9d8c8329d3abe6d8b0a7328",
+      "path": "pet/07-drag/public/pet.js",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/README.md",
+      "bytes": 13447,
+      "sha256": "a006aedae71ce9fa7dd070918dadb56f47c0eb1c2b0cd965e87a43c7305d2ef5",
+      "path": "pet/07-drag/README.md",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/tests/browser_check.cjs",
+      "bytes": 6117,
+      "sha256": "6410fea1fc75292767c0cbae7f1423db739dbd866b468ac56a7781b050a5a799",
+      "path": "pet/07-drag/tests/browser_check.cjs",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/tests/browser_fixture.py",
+      "bytes": 3455,
+      "sha256": "b6872f9ec159c0e01a6eda3c8b78e68caccc0b98bf07f1eeb25bf22c6525d37e",
+      "path": "pet/07-drag/tests/browser_fixture.py",
+      "stage": "pet/07-drag"
+    },
+    {
+      "source": "阿蕾奇诺拖动修复前备份_20261219_173553/阿蕾奇诺桌宠.exe",
+      "bytes": 874496,
+      "sha256": "41aca7c6caafa26f23983b6a4e6f5f8b8ea30b2e36d1586be081cf37afb72cc5",
+      "path": "pet/07-drag/阿蕾奇诺桌宠.exe",
+      "stage": "pet/07-drag"
     },
     {
       "member": "绯月Studio/界面预览.png",
