@@ -1,0 +1,12 @@
+{
+  "name": "队长 · 卡皮塔诺",
+  "model": "refined/Capitano.model3.json",
+  "voice": {
+    "enabled": false,
+    "ref_audio": "data/voice/capitano/reference.wav",
+    "prompt_text": "我从不以自身的善恶为标准来进行评判。",
+    "prompt_lang": "zh",
+    "text_lang": "zh",
+    "sovits_weights_path": "data/voice/capitano/voice.pth"
+  }
+}

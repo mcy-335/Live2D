@@ -1,0 +1,64 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Capitano.moc3",
+    "Textures": [
+      "Capitano.2048/texture_00.png"
+    ],
+    "Physics": "Capitano.physics3.json",
+    "DisplayInfo": "Capitano.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "欣然致意",
+        "File": "Capitano.happy.exp3.json"
+      },
+      {
+        "Name": "垂首",
+        "File": "Capitano.sad.exp3.json"
+      },
+      {
+        "Name": "警戒",
+        "File": "Capitano.angry.exp3.json"
+      },
+      {
+        "Name": "抬首",
+        "File": "Capitano.surprised.exp3.json"
+      },
+      {
+        "Name": "凝神",
+        "File": "Capitano.focused.exp3.json"
+      },
+      {
+        "Name": "温和颔首",
+        "File": "Capitano.soft_smile.exp3.json"
+      },
+      {
+        "Name": "侧首",
+        "File": "Capitano.wink.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Capitano.idle.motion3.json"
+        }
+      ],
+      "Nod": [
+        {
+          "File": "Capitano.nod.motion3.json"
+        }
+      ],
+      "Shake": [
+        {
+          "File": "Capitano.shake.motion3.json"
+        }
+      ],
+      "Talk": [
+        {
+          "File": "Capitano.talk.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": []
+}

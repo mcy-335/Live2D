@@ -1,0 +1,319 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Capitano.moc3",
+    "Textures": [
+      "Capitano.4096/texture_00.png"
+    ],
+    "Physics": "Capitano.physics3.json",
+    "DisplayInfo": "Capitano.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "欣然致意",
+        "File": "Capitano.happy.exp3.json"
+      },
+      {
+        "Name": "垂首",
+        "File": "Capitano.sad.exp3.json"
+      },
+      {
+        "Name": "警戒",
+        "File": "Capitano.angry.exp3.json"
+      },
+      {
+        "Name": "抬首",
+        "File": "Capitano.surprised.exp3.json"
+      },
+      {
+        "Name": "凝神",
+        "File": "Capitano.focused.exp3.json"
+      },
+      {
+        "Name": "温和颔首",
+        "File": "Capitano.soft_smile.exp3.json"
+      },
+      {
+        "Name": "侧首",
+        "File": "Capitano.wink.exp3.json"
+      }
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "Capitano.idle.motion3.json"
+        }
+      ],
+      "Nod": [
+        {
+          "File": "Capitano.nod.motion3.json"
+        }
+      ],
+      "Shake": [
+        {
+          "File": "Capitano.shake.motion3.json"
+        }
+      ],
+      "Talk": [
+        {
+          "File": "Capitano.talk.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": [],
+  "CapitanoRig": {
+    "units": 2,
+    "parts": {
+      "ArtMeshBackHair": {
+        "id": "rear",
+        "label": "后发",
+        "box": [
+          372.5,
+          223.5,
+          768,
+          782
+        ]
+      },
+      "ArtMeshTopwear18": {
+        "id": "tunic",
+        "label": "军装立领",
+        "box": [
+          372.5,
+          417,
+          765.5,
+          1058.5
+        ]
+      },
+      "ArtMeshTopwear17": {
+        "id": "waist",
+        "label": "腰封与背衬",
+        "box": [
+          406,
+          959,
+          735,
+          1300
+        ]
+      },
+      "ArtMeshTopwear16": {
+        "id": "chain1",
+        "label": "胸前金绳 1",
+        "box": [
+          458,
+          622.5,
+          682.5,
+          685.5
+        ]
+      },
+      "ArtMeshTopwear15": {
+        "id": "chain2",
+        "label": "胸前金绳 2",
+        "box": [
+          448,
+          684,
+          696,
+          766
+        ]
+      },
+      "ArtMeshTopwear14": {
+        "id": "chain3",
+        "label": "胸前金绳 3",
+        "box": [
+          440.5,
+          750.5,
+          700,
+          851
+        ]
+      },
+      "ArtMeshTopwear13": {
+        "id": "drop",
+        "label": "菱形坠饰",
+        "box": [
+          552,
+          649,
+          586.5,
+          769
+        ]
+      },
+      "ArtMeshTopwear12": {
+        "id": "pin",
+        "label": "领口金扣",
+        "box": [
+          489,
+          516.5,
+          650.5,
+          686
+        ]
+      },
+      "ArtMeshTopwear11": {
+        "id": "capeL",
+        "label": "画面左侧披风后摆",
+        "box": [
+          27,
+          518,
+          337,
+          1300
+        ]
+      },
+      "ArtMeshTopwear10": {
+        "id": "capeR",
+        "label": "画面右侧披风后摆",
+        "box": [
+          814,
+          518,
+          1113,
+          1300
+        ]
+      },
+      "ArtMeshTopwear9": {
+        "id": "armL",
+        "label": "画面左侧臂甲",
+        "box": [
+          116,
+          533,
+          382,
+          1300
+        ]
+      },
+      "ArtMeshTopwear8": {
+        "id": "armR",
+        "label": "画面右侧臂甲",
+        "box": [
+          771,
+          533,
+          1024,
+          1300
+        ]
+      },
+      "ArtMeshTopwear7": {
+        "id": "coatL",
+        "label": "画面左侧肩甲及前襟",
+        "box": [
+          158.5,
+          397.5,
+          499,
+          1300
+        ]
+      },
+      "ArtMeshTopwear6": {
+        "id": "coatR",
+        "label": "画面右侧肩甲及前襟",
+        "box": [
+          649,
+          398,
+          970,
+          1300
+        ]
+      },
+      "ArtMeshTopwear5": {
+        "id": "plumeL",
+        "label": "画面左侧肩羽",
+        "box": [
+          167,
+          403,
+          513.5,
+          633.5
+        ]
+      },
+      "ArtMeshTopwear4": {
+        "id": "plumeR",
+        "label": "画面右侧肩羽",
+        "box": [
+          627,
+          402.5,
+          971.5,
+          634
+        ]
+      },
+      "ArtMeshTopwear3": {
+        "id": "ruffL",
+        "label": "画面左侧前毛领",
+        "box": [
+          236,
+          451,
+          513.5,
+          735.5
+        ]
+      },
+      "ArtMeshTopwear2": {
+        "id": "ruffR",
+        "label": "画面右侧前毛领",
+        "box": [
+          627,
+          451,
+          904,
+          734
+        ]
+      },
+      "ArtMeshTopwear": {
+        "id": "cross",
+        "label": "肩头银徽",
+        "box": [
+          165,
+          534,
+          343,
+          689
+        ]
+      },
+      "ArtMeshFrontHairR": {
+        "id": "lockL",
+        "label": "画面左侧发束",
+        "box": [
+          442.5,
+          302.5,
+          520.5,
+          714.5
+        ]
+      },
+      "ArtMeshFrontHairL": {
+        "id": "lockR",
+        "label": "画面右侧发束",
+        "box": [
+          626,
+          296.5,
+          694.5,
+          771.5
+        ]
+      },
+      "ArtMeshFace4": {
+        "id": "shell",
+        "label": "盔体与下颌护甲",
+        "box": [
+          428.5,
+          60.5,
+          711.5,
+          453.5
+        ]
+      },
+      "ArtMeshFace3": {
+        "id": "templeL",
+        "label": "左侧耳链",
+        "box": [
+          466,
+          291.5,
+          542.5,
+          332
+        ]
+      },
+      "ArtMeshFace2": {
+        "id": "templeR",
+        "label": "右侧耳链",
+        "box": [
+          597.5,
+          291.5,
+          673,
+          332
+        ]
+      },
+      "ArtMeshFace": {
+        "id": "crest",
+        "label": "星形前饰",
+        "box": [
+          453.5,
+          38,
+          686.5,
+          337
+        ]
+      }
+    }
+  }
+}

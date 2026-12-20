@@ -1,1 +1,0 @@
-{"target":"gif","compiler":"3.9.1","files":["model.gif"],"losses":[{"object":"*","feature":"structure","handling":"baked","note":"Rendered to pixels; deformers, parameters and meshes are not kept"},{"object":"*","feature":"texture_size","handling":"approximated","note":"GIF holds 256 colors and 1-bit transparency"}]}

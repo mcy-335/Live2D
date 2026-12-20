@@ -1,0 +1,37 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.45,
+  "FadeOutTime": 0.55,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "Value": 0,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamAngleY",
+      "Value": 10,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "Value": -1,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "Value": 0,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "Value": 2,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamBodyLean",
+      "Value": -0.48,
+      "Blend": "Add"
+    }
+  ]
+}
